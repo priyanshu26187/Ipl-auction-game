@@ -1,0 +1,1 @@
+This project is based on the famous Indian Cricket League named IPL. Every year before the league starts there is an auction in which every team buy players. In this project you can also name your own team and purchase players for your team.
